@@ -52,7 +52,7 @@ img{pointer-events: none;}
 | 2026 | _D.&#8209;T.&nbsp;Nguyen_ | Local density approximations of 3D self-gravitating Bose&#8288;&#8211;&#8288;Einstein condensate | SIAM Journal on Applied Mathematics, 86(4), pp.&nbsp;1593&#8288;&#8211;&#8288;1608 <br /> [Article](https://doi.org/10.1137/25M1783114), [Preview](https://epubs.siam.org/eprint/PRSCCCPZRHREDMXITPJA/full) |
 | 2026 | _T.A.T. Doan_, <br /> _D.&#8209;T.&nbsp;Nguyen_ | Local Density Approximation and Other Limit Regimes for a Homogeneous Bose Gas with Repulsive Three-Body Interactions in Low-Dimensional Space | Vietnam Journal of Mathematics <br /> [Article](https://doi.org/10.1007/s10013-026-00811-z) |
 | 2026 | _B.&#8209;D. Le_, <br /> _D.&#8209;T.&nbsp;Nguyen_ | Vortex patterns of a two-dimensional Bose&#8288;&#8211;&#8288;Einstein condensate at the almost critical rotational speed | The European Physical Journal Plus 141(937), pp.&nbsp;1&#8288;&#8211;&#8288;17 <br /> [Article](https://doi.org/10.1140/epjp/s13360-026-08170-x), [Preview](https://rdcu.be/fAep7), [Preprint](https://arxiv.org/abs/2511.13212) |
-| 2025 | _A. Ataei_, <br /> _A. Ellingsen_, <br /> _F. Getzner_, <br /> _T. Girardot_, <br /> _D. Lundholm_, <br /> _D.&#8209;T.&nbsp;Nguyen_ | Nonlinear Landau levels in the almost-bosonic anyon gas | Physical Review A <br /> [Article](https://doi.org/10.1103/mqmr-5p44), [Preprint](https://arxiv.org/abs/2510.14679) |
+| 2026 | _A. Ataei_, <br /> _A. Ellingsen_, <br /> _F. Getzner_, <br /> _T. Girardot_, <br /> _D. Lundholm_, <br /> _D.&#8209;T.&nbsp;Nguyen_ | Nonlinear Landau levels in the almost-bosonic anyon gas | Physical Review A <br /> [Article](https://doi.org/10.1103/mqmr-5p44), [Preprint](https://arxiv.org/abs/2510.14679) |
 | 2025 | _D.&#8209;T.&nbsp;Nguyen_, <br /> N. Rougerie | Erratum&#8288;&#8211;&#8288;Addendum to Thomas&#8288;&#8211;&#8288;Fermi profile of a fast rotating Bose&#8288;&#8211;&#8288;Einstein condensate | Pure and Applied Analysis, 7(1), pp.&nbsp;243&#8288;&#8211;&#8288;249 <br /> [Article](https://doi.org/10.2140/paa.2025.7.243), [Preprint](https://arxiv.org/abs/2201.04418v3) |
 | 2025 | _D.&#8209;T.&nbsp;Nguyen_ | Stabilization against collapse of 2D attractive Bose&#8288;&#8211;&#8288;Einstein condensates with repulsive three-body interactions | Letters in Mathematical Physics, 115(2), p.&nbsp;31 <br /> [Article](https://doi.org/10.1007/s11005-025-01897-1), [Preprint](https://arxiv.org/pdf/2306.17617v1.pdf) |
 | 2024 | _D.&#8209;T.&nbsp;Nguyen_ | 2D attractive almost-bosonic anyon gases | ArXiv:2409.00409 <br /> [Preprint](https://arxiv.org/abs/2409.00409) |
@@ -73,9 +73,7 @@ img{pointer-events: none;}
 
 | Year | Course | Place |
 | --- | --- | --- |
-| Spring 2025 | Multivariable Calculus, Mathematical Quantum Mechanics | VNU-HCMUS |
-| Fall 2025 | Multivariable Calculus, Nonlinear Analysis | VNU-HCMUS |
-| Spring 2025 | Multivariable Calculus, PDEs | VNU-HCMUS |
+| Since 2025 | Multivariable Calculus, PDEs, Nonlinear Analysis, Mathematical Quantum Mechanics | VNU-HCMUS |
 | Fall 2023 | Multivariable Calculus | Uppsala University |
 | Summer 2020 | Mathematical Quantum Mechanics II | LMU Munich |
 | Winter 2019 | Mathematical Quantum Mechanics I | LMU Munich |
@@ -91,6 +89,7 @@ img{pointer-events: none;}
 
 | Year | Name | Place |
 | --- | --- | --- |
+| 2026 | VNU-HCM Annual Science and Technology Award for Young Scientists with Outstanding International Publications | Vietnam |
 | 2026 | ICM 2026 Travel Grant for Early Career Mathematicians | USA |
 | 2014&#8288;&#8211;&#8288;2016 | [Lebesgue Master Scholarship](https://www.lebesgue.fr/en/content/bourses_master) | France |
 | 2012&#8288;&#8211;&#8288;2014 | [Scholarship for excellent students from Vietnam Institute for Advanced Study in Mathematics](https://viasm.edu.vn/en/npdm/student-scholarship) | Vietnam |
