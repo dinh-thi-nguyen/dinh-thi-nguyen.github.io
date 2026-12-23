@@ -83,7 +83,7 @@ img{pointer-events: none;}
 | Summer 2017 | Complex Analysis | LMU Munich |
 
 
-`Achievements`
+`Achievements & Awards`
 ===
 ---
 
@@ -92,6 +92,7 @@ img{pointer-events: none;}
 | 2026 | VNU-HCM Annual Science and Technology Award for Young Scientists with Outstanding International Publications | Vietnam |
 | 2026 | ICM 2026 Travel Grant for Early Career Mathematicians | USA |
 | 2014&#8288;&#8211;&#8288;2016 | [Lebesgue Master Scholarship](https://www.lebesgue.fr/en/content/bourses_master) | France |
+| 2014 | Valedictorian, Bachelor of Science in Mathematics, University of Science, VNU-HCM | Vietnam |
 | 2012&#8288;&#8211;&#8288;2014 | [Scholarship for excellent students from Vietnam Institute for Advanced Study in Mathematics](https://viasm.edu.vn/en/npdm/student-scholarship) | Vietnam |
 | 2010&#8288;&#8211;&#8288;2014 | Scholarship for excellent students from Vietnam National University | Vietnam |
 | 2010 | Odon Vallet Scholarship for excellent high school students | Vietnam |
